@@ -94,7 +94,13 @@ public @interface API {
 		 * IDEs and the compiler. However, there are also cases where this status
 		 * can be used on its own, for example when transitioning a {@link #MAINTAINED}
 		 * feature to an {@link #INTERNAL} one.
+		 *
+		 * @deprecated should no longer be used. The deprecated status is
+		 * orthogonal to the other statuses. For example an API can be both stable
+		 * and deprecated. For example a method will be removed, but not in the
+		 * current major. Use the {@link Deprecated @Deprecated} exclusively.
 		 */
+		@Deprecated
 		DEPRECATED,
 
 		/**
