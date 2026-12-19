@@ -30,6 +30,7 @@ loadScripts(document, 'script');</script>
 <li><a href="package-summary.html">Package</a></li>
 <li class="nav-bar-cell1-rev">Class</li>
 <li><a href="package-tree.html">Tree</a></li>
+<li><a href="../../../deprecated-list.html">Deprecated</a></li>
 <li><a href="../../../index-all.html">Index</a></li>
 <li><a href="../../../help-doc.html#class">Help</a></li>
 </ul>
@@ -125,7 +126,9 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color"><code><a href="#DEPRECATED" class="member-name-link">DEPRECATED</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">Should no longer be used.</div>
+<div class="block"><span class="deprecated-label">Deprecated.</span>
+<div class="deprecation-comment">should no longer be used.</div>
+</div>
 </div>
 <div class="col-first odd-row-color"><code><a href="#EXPERIMENTAL" class="member-name-link">EXPERIMENTAL</a></code></div>
 <div class="col-last odd-row-color">
@@ -202,7 +205,14 @@ the order they are declared.</div>
 <li>
 <section class="detail" id="DEPRECATED">
 <h3>DEPRECATED</h3>
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="API.Status.html" title="enum class in org.apiguardian.api">API.Status</a></span>&nbsp;<span class="element-name">DEPRECATED</span></div>
+<div class="member-signature"><span class="annotations"><a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Deprecated.html" title="class or interface in java.lang" class="external-link">@Deprecated</a>
+</span><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="API.Status.html" title="enum class in org.apiguardian.api">API.Status</a></span>&nbsp;<span class="element-name">DEPRECATED</span></div>
+<div class="deprecation-block"><span class="deprecated-label">Deprecated.</span>
+<div class="deprecation-comment">should no longer be used. The deprecated status is orthogonal to
+ the other statuses. For example an API can be both stable and deprecated. The
+ method will be removed, but not in the current major. Instead, use the
+ <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Deprecated.html" title="class or interface in java.lang" class="external-link"><code>@Deprecated</code></a> annotation exclusively.</div>
+</div>
 <div class="block">Should no longer be used. Might disappear in the next minor release.
 
  <p>This status is usually used in combination with the standard annotation
@@ -230,8 +240,8 @@ the order they are declared.</div>
 <div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="API.Status.html" title="enum class in org.apiguardian.api">API.Status</a></span>&nbsp;<span class="element-name">MAINTAINED</span></div>
 <div class="block">Intended for features that will not be changed in a backwards-incompatible
  way for at least the next minor release of the current major version.
- If scheduled for removal, such a feature will be demoted to
- <a href="#DEPRECATED"><code>DEPRECATED</code></a> first.</div>
+ If scheduled for removal, such a feature will be deprecated first by using
+ the <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Deprecated.html" title="class or interface in java.lang" class="external-link"><code>@Deprecated</code></a> annotation.</div>
 </section>
 </li>
 <li>
@@ -239,7 +249,9 @@ the order they are declared.</div>
 <h3>STABLE</h3>
 <div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="API.Status.html" title="enum class in org.apiguardian.api">API.Status</a></span>&nbsp;<span class="element-name">STABLE</span></div>
 <div class="block">Intended for features that will not be changed in a backwards-incompatible
- way in the current major version.</div>
+ way in the current major version. If scheduled for removal, such a feature
+ will be deprecated first by using the <a href="https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/Deprecated.html" title="class or interface in java.lang" class="external-link"><code>@Deprecated</code></a>
+ annotation.</div>
 </section>
 </li>
 </ul>
