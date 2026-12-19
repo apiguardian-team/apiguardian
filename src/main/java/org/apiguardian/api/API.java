@@ -58,7 +58,7 @@ public @interface API {
 	/**
 	 * The version of the API when the {@link #status} was last changed.
 	 *
-	 * <p>Defaults to an empty string, signifying that the <em>since</em>
+	 * <p>Defaults to an empty string, signifying that the <code>since</code>
 	 * version is unknown.
 	 */
 	String since() default "";
@@ -95,11 +95,10 @@ public @interface API {
 		 * can be used on its own, for example when transitioning a {@link #MAINTAINED}
 		 * feature to an {@link #INTERNAL} one.
 		 *
-		 * @deprecated should no longer be used. The deprecated status is
-		 * orthogonal to the other statuses. For example an API can be both stable
-		 * and deprecated. For example a method will be removed, but not in the
-		 * current major. Instead, use the {@link Deprecated @Deprecated}
-		 * annotation exclusively.
+		 * @deprecated should no longer be used. The deprecated status is orthogonal to
+		 * the other statuses. For example an API can be both stable and deprecated. The
+		 * method will be removed, but not in the current major. Instead, use the
+		 * {@link Deprecated @Deprecated} annotation exclusively.
 		 */
 		@Deprecated
 		DEPRECATED,
@@ -117,14 +116,16 @@ public @interface API {
 		/**
 		 * Intended for features that will not be changed in a backwards-incompatible
 		 * way for at least the next minor release of the current major version.
-		 * If scheduled for removal, such a feature will be demoted to
-		 * {@link #DEPRECATED} first.
+		 * If scheduled for removal, such a feature will be deprecated first by using
+		 * the {@link Deprecated @Deprecated} annotation.
 		 */
 		MAINTAINED,
 
 		/**
 		 * Intended for features that will not be changed in a backwards-incompatible
-		 * way in the current major version.
+		 * way in the current major version. If scheduled for removal, such a feature
+		 * will be deprecated first by using the {@link Deprecated @Deprecated}
+		 * annotation.
 		 */
 		STABLE;
 
