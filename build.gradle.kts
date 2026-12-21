@@ -9,7 +9,7 @@ plugins {
 	id("signing")
 	id("biz.aQute.bnd.builder") version "7.5.0"
 	id("net.nemerosa.versioning") version "4.0.1"
-	id("org.ajoberstar.git-publish") version "6.0.0"
+	id("org.ajoberstar.git-publish") version "6.0.1"
 	id("com.gradleup.nmcp") version "1.5.0"
 }
 
