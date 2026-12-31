@@ -1,6 +1,6 @@
 plugins {
     id("com.gradle.develocity") version "4.6.2"
-    id("com.gradle.common-custom-user-data-gradle-plugin") version "2.8.0"
+    id("com.gradle.common-custom-user-data-gradle-plugin") version "2.8.1"
 }
 
 rootProject.name = "apiguardian-api"
